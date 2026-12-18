@@ -1,3 +1,6 @@
+-- Legacy database setup, fictional demo records, and SQL analysis examples.
+-- Run only against a fresh database. This script does not drop or delete data,
+-- but its CREATE TABLE and INSERT statements are not safe to rerun.
 create database personal_finance;
 use personal_finance;
 
@@ -17,7 +20,6 @@ payment_method varchar(30),
 FOREIGN KEY(category_id) references categories(category_id),
 check (amount > 0) 
 );
-drop table transactions;
 CREATE TABLE budgets(
 budget_id int auto_increment primary key,
 category_id int not null,
@@ -413,4 +415,3 @@ SELECT COUNT(*) AS total_budget_records
 FROM budgets;
 
 select * from transactions;
-delete from transactions where transaction_id = 87;

@@ -11,7 +11,7 @@ The application will not connect to banks, execute financial transactions, or pr
 
 ## Databases and SQL
 
-The original `personal_finance` database contains development records. Its source file, `personal_finance.sql`, also contains the existing analysis queries and must be preserved. It includes a `DROP TABLE transactions` statement and a `DELETE FROM transactions WHERE transaction_id = 87` statement; do not execute the entire script against a database containing records.
+The original `personal_finance` database contains fictional development records. Its source file, `personal_finance.sql`, preserves the analysis queries and demo data. Its destructive `DROP TABLE` and `DELETE` statements have been removed. Run the script only against a fresh database because its table creation and inserts are not safe to rerun against an existing setup.
 
 The separate `personal_finance_analyzer.sql` creates the `PERSONAL_FINANCE_ANALYZER` database, its `categories`, `transactions`, and `budgets` tables, and the ten standard categories. It contains no sample transaction or budget rows. Run it only once against a fresh database; it is not idempotent.
 

@@ -1,3 +1,7 @@
+-- Primary schema setup for the Streamlit analyzer.
+-- Run once against a fresh MySQL setup. This script creates the database,
+-- tables, and standard categories; it does not drop tables or insert demo
+-- transactions or budgets.
 create database PERSONAL_FINANCE_ANALYZER;
 USE PERSONAL_FINANCE_ANALYZER;
 

@@ -98,7 +98,7 @@ In MySQL Workbench, you can open `personal_finance_analyzer.sql` and execute it.
 
 The analyzer script does not create sample transactions or budgets and is not idempotent. Run it only against a fresh database setup.
 
-The original `personal_finance.sql` contains the earlier development database, sample records, analysis queries, and a destructive `DROP TABLE`/`DELETE` section. Do not execute the entire original script against a database that contains records you want to preserve.
+The legacy `personal_finance.sql` contains a separate development database, fictional sample transactions and budgets, and analysis queries. Destructive `DROP TABLE` and `DELETE` statements have been removed. Like the analyzer setup script, it is intended for a fresh database; its table creation and sample-data inserts are not safe to rerun against an existing setup.
 
 ## Environment Configuration
 
